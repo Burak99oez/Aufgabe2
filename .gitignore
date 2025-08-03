@@ -1,0 +1,7 @@
+# Environments
+venv/
+ENV/
+env/
+.venv/
+# Zuordnungsergebnis nicht ins Repository aufnehmen
+zuordnung_ergebnis.xlsx
